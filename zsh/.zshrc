@@ -133,27 +133,10 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home
 #export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home
 
 # ----------------------------
-# Rust
-# ----------------------------
-
-# export CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER=x86_64-linux-gnu-gcc
-
-# ----------------------------
 # Idea commands
 # ----------------------------
 
 export PATH="$PATH:$HOME/Library/Application Support/JetBrains/Toolbox/scripts"
-
-# ----------------------------
-# Pyenv and Pipx
-# ----------------------------
-
-# Created by `pipx` on 2025-03-05 22:27:17
-export PATH="$PATH:$HOME/.local/bin"
-
-export PYENV_ROOT="$HOME/.pyenv"
-[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init -)"
 
 # ----------------------------
 # Claude Code settings
@@ -169,7 +152,3 @@ export CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1
 # ----------------------------
 
 [ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
-
-export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
-export LDFLAGS="-L/opt/homebrew/opt/llvm/lib"
-export CPPFLAGS="-I/opt/homebrew/opt/llvm/include"
