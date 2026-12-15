@@ -147,6 +147,8 @@ export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 export NODE_OPTIONS="--max-old-space-size=8192"
 export CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1
 
+export PI_OFFLINE=1
+
 # ----------------------------
 # Machine-specific overrides (not tracked)
 # ----------------------------
